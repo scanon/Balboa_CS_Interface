@@ -92,7 +92,7 @@ The circuitry was heavily inspired by the one design by Magnus.  The main differ
 is Magnus fed the top-side controller control lines through an OR-gate.  I instead isolated the top-side buttons with a diode.  Many of the other elements are the same.  A photocoupler is used to isolate
 the 5V controller supplied postiive from the 3.3V ESP lines.  Currently only temperature and light buttons are implemented since this is what is required to control the mode and temperature.  Remotely enabling the Jets seemed unneccesary.
 
-TODO: Add diagram of circuit
+<img src="./extras/Wiring-Sketch.png" width="557">
 
 
 ## Acknowledgements
